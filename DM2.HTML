@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dias Marketing - Amanda Dias</title>
+
+    <style>
+        /* === ESTILO GERAL DO SITE === */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* === CABEÇALHO (com imagem de fundo) === */
+        header {
+            background-image: url('DDI.jpg');
+            /* Troca pelo nome da tua imagem */
+            background-size: cover;
+            /* cobre todo o espaço */
+            background-position: center;
+            /* centraliza a imagem */
+            text-align: center;
+            color: white;
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        /* === CAMADA ESCURA TRANSPARENTE SOBRE A IMAGEM === */
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 0;
+        }
+
+        /* === TEXTO DO CABEÇALHO (fica por cima da imagem) === */
+        header h1,
+        header p {
+            position: relative;
+            z-index: 1;
+            animation: fadeInDown 1s ease;
+        }
+
+        /* === MENU DE NAVEGAÇÃO === */
+        nav {
+            background-color: #fa7200;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #ff9a00;
+        }
+
+        /* === SEÇÕES DO SITE === */
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #ff9a00;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        /* === CARDS (ex: cursos, mentorias, aulas) === */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            width: 280px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* === BOTÃO DE AÇÃO (CTA) === */
+        .cta a {
+            display: inline-block;
+            background-color: #ff9a00;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .cta a:hover {
+            background-color: #fa7200;
+        }
+
+        /* === RODAPÉ === */
+        footer {
+            background-color: #fa7200;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+            margin-top: 60px;
+        }
+
+        /* === ANIMAÇÃO DE ENTRADA === */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* === RESPONSIVIDADE (ajuste pro celular) === */
+        @media (max-width: 768px) {
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            header {
+                padding: 60px 20px;
+            }
+
+            section h2 {
+                font-size: 1.6em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- === CABEÇALHO === -->
+    <header>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <p></p>
+        <br />
+        <br />
+        <br />
+    </header>
+
+    <!-- === MENU DE NAVEGAÇÃO === -->
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#mentorias">Mentorias</a>
+        <a href="#aulas">Aulas</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <!-- === SEÇÃO SOBRE === -->
+    <section id="sobre">
+        <h2><strong>Quem Somos</strong></h2>
+        <p> <strong>Amanda Dias,</strong> estrategista digital, professora
+            de redes sociais e mentora de posicionamento autêntico.
+            <strong>Minha missão é ajudar marcas e empreendedores a
+                construírem uma presença digital com propósito</strong>, identidade e resultado real.
+            <br />
+            <br />
+            A <strong>Dias Marketing</strong> nasceu para ser mais do que uma marca:
+            é um movimento de crescimento e autenticidade, onde
+            cada negócio encontra seu verdadeiro lugar no online.
+            Aqui, eu uno estratégia, design e propósito para transformar
+            ideias em marcas fortes e marcas em conexões reais.
+        </p>
+        <br />
+        <br />
+        <img src="foto do corpo.jpg" alt="apresentação" style="width: 100%; border-radius: 20px;">
+    </section>
+
+    <!-- === SEÇÃO MENTORIAS === -->
+    <section id="mentorias">
+        <h2>Mentorias</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="2.jpg" alt="Imagem de mentoria de estratégia" style="width: 100%; border-radius: 10px;">
+                <h3>💡Consultoria Estratégia</h3>
+                <p>Transforme suas redes em um canal de vendas e posicionamento forte. Agende agora sua consultoria
+                    personalizada e veja o que sua marca pode alcançar!</p>
+            </div>
+
+            <div class="card">
+                <img src="1.jpg" alt="Imagem de mentoria de vendas" style="width: 100%; border-radius: 10px;">
+                <h3>📈Mentoria Estratégia</h3>
+                <p>Chegou a hora de elevar o seu negócio digital com propósito e estratégia.
+                    Garanta sua vaga na mentoria e construa um posicionamento autêntico que gera resultados reais!
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- === SEÇÃO AULAS === -->
+    <section id="aulas">
+        <h2>Aulas e Cursos</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>📱 Redes Sociais para Iniciantes</h3>
+                <p>Aprende o passo a passo pra começar com o pé direito nas redes!</p>
+            </div>
+            <div class="card">
+                <h3>🎨 Canva para Iniciantes</h3>
+                <p>Cria posts incríveis e profissionais mesmo sem saber design!</p>
+            </div>
+            <div class="card">
+                <h3>🤖 Inteligência Artificial nas Redes</h3>
+                <p>Descubra como usar IA para agilizar a criação de conteúdo e melhorar sua produtividade.</p>
+            </div>
+
+            <div class="card">
+                <h3>💬 Vendas Digitais</h3>
+                <p>Aprenda estratégias de conversão e engajamento para vender mais nas redes sociais.</p>
+            </div>
+        </div>
+        </div>
+        <BR />
+
+
+        <div class="cta">
+            <a href="https://wa.me/5581986684484" target="_blank">Fala comigo no WhatsApp 💬</a>
+        </div>
+    </section>
+
+    <!-- === RODAPÉ === -->
+    <footer id="contato">
+        <p>Igarassu - PE | @diasmarketing_ad</p>
+        <p>© 2025 Dias Marketing - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
